@@ -57,6 +57,12 @@ rm -rf package/luci/luci-app-argon-config
 cp -r package/luci/luci-theme-argon/compat/luci-app-argon-config \
       package/luci/luci-app-argon-config
 
+rm -rf package/qmodem
+GIT_TERMINAL_PROMPT=0 git clone --depth 1 \
+	https://github.com/FUjr/QModem.git \
+	package/qmodem
+rm -rf package/qmodem/.git package/qmodem/.github
+
 for p in "$REPO_DIR"/patches/*.patch; do
 	patch -p1 -i "$p"
 done
