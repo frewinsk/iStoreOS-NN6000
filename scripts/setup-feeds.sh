@@ -64,7 +64,7 @@ done
 
 LUCI_ZH_PO=feeds/luci/modules/luci-base/po/zh_Hans/base.po
 if [ -f "$LUCI_ZH_PO" ]; then
-	for _pair in 'About|关于' 'Temperature|温度' 'Donation QR Code|赞赏码'; do
+	for _pair in 'Temperature|温度'; do
 		_msgid=${_pair%%|*}
 		_msgstr=${_pair#*|}
 		if ! grep -qxF "msgid \"$_msgid\"" "$LUCI_ZH_PO"; then
