@@ -248,4 +248,4 @@ CONFIG_NSS_DRV_WIFI_MESH_ENABLE=y
 CONFIG_PACKAGE_kmod-macvlan=y
 
 # Open the application
-CONFIG_PACKAGE_luci-app-qmodem=y
+CONFIG_PACKAGE_luci-app-qmodem-next=y
