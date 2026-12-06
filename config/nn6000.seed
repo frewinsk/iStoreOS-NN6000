@@ -246,3 +246,6 @@ CONFIG_NSS_DRV_WIFI_MESH_ENABLE=y
 
 # Docker macvlan NSS offload: ECM auto-enables ECM_INTERFACE_MACVLAN_ENABLE=y
 CONFIG_PACKAGE_kmod-macvlan=y
+
+# Open the application
+CONFIG_PACKAGE_luci-app-qmodem=y
